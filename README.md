@@ -18,10 +18,24 @@ Second-year Computer Science student at UC Santa Cruz. Building full-stack appli
 
 ## What I’m building
 
-| Project | Description |
-| :--- | :--- |
-| [**Parity**](https://github.com/aambhipatel/parity) | A local-first portfolio tracker that brings brokerage transactions and bank statements together. See how your net worth changes over time and trace the profit or loss on each closed options trade back to the lots you bought. |
-| [**Cinematica**](https://github.com/aambhipatel/cinematica) | A movie and TV discovery app that keeps ratings hidden until you choose to reveal them. Browse cast and episode details, find where to stream a title, or ask Matinée for recommendations and narrow the results with follow-up questions. |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Project</th>
+      <th align="center">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left"><a href="https://github.com/aambhipatel/parity"><strong>Parity</strong></a></td>
+      <td align="left">A local-first portfolio tracker that brings brokerage transactions and bank statements together. See how your net worth changes over time and trace the profit or loss on each closed options trade back to the lots you bought.</td>
+    </tr>
+    <tr>
+      <td align="left"><a href="https://github.com/aambhipatel/cinematica"><strong>Cinematica</strong></a></td>
+      <td align="left">A movie and TV discovery app that keeps ratings hidden until you choose to reveal them. Browse cast and episode details, find where to stream a title, or ask Matinée for recommendations and narrow the results with follow-up questions.</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Experience & Leadership
 
