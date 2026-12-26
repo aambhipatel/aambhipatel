@@ -43,15 +43,6 @@ I lead a four-person executive board and coordinate rehearsals, filming, and liv
 | **APIs & AI** | ![FastAPI](https://img.shields.io/badge/FastAPI-253D55?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-253D55?style=flat-square&logo=pydantic&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-253D55?style=flat-square&logo=openapiinitiative&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-253D55?style=flat-square&logo=openai&logoColor=white) ![MiniLM](https://img.shields.io/badge/MiniLM-253D55?style=flat-square&logo=huggingface&logoColor=white) |
 | **Data & tools** | ![SQLite](https://img.shields.io/badge/SQLite-116F73?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-116F73?style=flat-square&logo=docker&logoColor=white) ![Compose](https://img.shields.io/badge/Compose-116F73?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-116F73?style=flat-square&logo=git&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-116F73?style=flat-square&logo=pytest&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-116F73?style=flat-square&logo=jest&logoColor=white) |
 
-## GitHub activity
-
-<!-- The requested deployment returned HTTP 503 during verification. To restore it when available, replace the stats image host with github-readme-stats.vercel.app. -->
-<p align="center">
-  <a href="https://github.com/aambhipatel">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=aambhipatel&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=168F91&amp;icon_color=168F91&amp;text_color=778899" alt="Aambhi Patel’s GitHub statistics">
-  </a>
-</p>
-
 ## Let’s collaborate
 
 Have any questions or want to connect? [Connect on LinkedIn](https://www.linkedin.com/in/aambhipatel/) or [email me](mailto:aambhipatel2@gmail.com).
