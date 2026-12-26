@@ -10,7 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aambhipatel"><img src="https://img.shields.io/badge/GitHub-253D55?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/aambhipatel/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMiIgZmlsbD0id2hpdGUiLz48cGF0aCBmaWxsPSIjMEE2NkMyIiBkPSJNNCA5aDR2MTJINHpNMTAgOWg0djEuNkMxNiA3LjUgMjEgOCAyMSAxM3Y4aC00di03YzAtMy0zLTMtMyAwdjdoLTR6Ii8%2BPGNpcmNsZSBmaWxsPSIjMEE2NkMyIiBjeD0iNiIgY3k9IjUiIHI9IjIuMiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
   <a href="mailto:aambhipatel2@gmail.com"><img src="https://img.shields.io/badge/Email-116F73?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Aambhi"></a>
 </p>
