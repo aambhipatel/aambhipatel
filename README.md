@@ -18,10 +18,10 @@ Second-year Computer Science student at UC Santa Cruz. Building full-stack appli
 
 ## What I’m building
 
-| Featured work | Description | Engineering decisions | Scale |
-| :--- | :--- | :--- | :--- |
-| [**Parity**](https://github.com/aambhipatel/parity) | Track net worth and options trades across brokerage accounts and bank statements. | SQLite storage, exact decimal arithmetic and FIFO lot matching. | Hundreds of transaction patterns covered by regression tests |
-| [**Cinematica**](https://github.com/aambhipatel/cinematica) | Explore movies and TV shows, get recommendations and reveal ratings when you choose. | Four APIs and background plot indexing with MiniLM. | 10,813 Oscar nomination records indexed by IMDb ID · 336 tests verified |
+| Project title | Description |
+| :--- | :--- |
+| [**Parity**](https://github.com/aambhipatel/parity) | A local-first portfolio tracker that brings brokerage transactions and bank statements together. See how your net worth changes over time and trace the profit or loss on each closed options trade back to the lots you bought. |
+| [**Cinematica**](https://github.com/aambhipatel/cinematica) | A movie and TV discovery app that keeps ratings hidden until you choose to reveal them. Browse cast and episode details, find where to stream a title, or ask Matinée for recommendations and narrow the results with follow-up questions. |
 
 ## Experience & Leadership
 
