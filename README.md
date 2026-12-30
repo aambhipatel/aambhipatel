@@ -1,62 +1,65 @@
-<h1 align="center">Aambhi Patel</h1>
-
 <p align="center">
-  <strong>Full-stack developer · Executive Producer &amp; President, On The Spot</strong><br>
-  San Jose &amp; Santa Cruz, CA
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aambhipatel"><img src="https://www.gitskins.com/api/section/hero?username=aambhipatel&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67939703%3Fu%3D537fa1ad38f10d5a3309a77ef6f91917481d510b%26v%3D4" alt="aambhipatel hero visual" /></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&amp;weight=600&amp;size=21&amp;pause=1600&amp;color=168F91&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=48&amp;lines=Local-first+software;AI+search+and+recommendations;Full-stack+engineering" alt="Local-first software, AI search and recommendations, full-stack engineering">
-</p>
+<p align="center"><b>Aambhi Patel</b> · Full-Stack Developer<br/>
+
+<p align="center"><a href="https://github.com/aambhipatel">GitHub</a></p>
+
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aambhipatel/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMiIgZmlsbD0id2hpdGUiLz48cGF0aCBmaWxsPSIjMEE2NkMyIiBkPSJNNCA5aDR2MTJINHpNMTAgOWg0djEuNkMxNiA3LjUgMjEgOCAyMSAxM3Y4aC00di03YzAtMy0zLTMtMyAwdjdoLTR6Ii8%2BPGNpcmNsZSBmaWxsPSIjMEE2NkMyIiBjeD0iNiIgY3k9IjUiIHI9IjIuMiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
-  <a href="mailto:aambhipatel2@gmail.com"><img src="https://img.shields.io/badge/Email-116F73?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Aambhi"></a>
+  <img src="https://www.gitskins.com/api/section/projects?username=aambhipatel&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67939703%3Fu%3D537fa1ad38f10d5a3309a77ef6f91917481d510b%26v%3D4" alt="aambhipatel projects visual" />
 </p>
 
-Second-year Computer Science student at UC Santa Cruz. Building full-stack applications with different usecases. Leader of a comedy skit organization on-campus.
+- [parity](https://github.com/aambhipatel/parity) · ★ 0 — A finance tracker for options trades, with FIFO matching, realized P/L, and payoff charts.
+- [cinematica](https://github.com/aambhipatel/cinematica) · ★ 0 — A lightweight movie and TV lookup app that hides ratings by default.
+- [halohud](https://github.com/aambhipatel/halohud) · ★ 0 — An F1 inspired halo overlay for Assetto Corsa.
 
-## What I’m building
+</details>
 
-<table>
-  <thead>
-    <tr>
-      <th align="center">Project</th>
-      <th align="center">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><a href="https://github.com/aambhipatel/parity"><strong>Parity</strong></a></td>
-      <td align="left">A local-first portfolio tracker that brings brokerage transactions and bank statements together. See how your net worth changes over time and trace the profit or loss on each closed options trade back to the lots you bought.</td>
-    </tr>
-    <tr>
-      <td align="center"><a href="https://github.com/aambhipatel/cinematica"><strong>Cinematica</strong></a></td>
-      <td align="left">A movie and TV discovery app that keeps ratings hidden until you choose to reveal them. Browse cast and episode details, find where to stream a title, or ask Matinée for recommendations and narrow the results with follow-up questions.</td>
-    </tr>
-  </tbody>
-</table>
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-## Experience & Leadership
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=aambhipatel&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67939703%3Fu%3D537fa1ad38f10d5a3309a77ef6f91917481d510b%26v%3D4" alt="aambhipatel stack visual" />
+</p>
 
-**IDX Exchange** · Incoming Agentic AI Engineer Intern · January–April 2027
+</details>
 
-I’ll work on a multi-agent assistant for real estate analytics and recommendations using **over 667,000 MLS records**. The planned scope includes semantic search, retrieval-augmented generation, and conversational memory.
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-**On The Spot** · Executive Producer & President
+<b>4</b> public repositories, <b>0</b> stars, <b>115</b> contributions in the last year, a longest streak of <b>5</b> days and <b>0</b> followers.
 
-I lead a four-person executive board and coordinate rehearsals, filming, and live shows for a team of 10+ students. I’ve recruited and onboarded 10+ new members across production roles.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=aambhipatel&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67939703%3Fu%3D537fa1ad38f10d5a3309a77ef6f91917481d510b%26v%3D4" alt="aambhipatel stats visual" />
+</p>
 
-## Tech stack
+</details>
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-253D55?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-253D55?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-253D55?style=flat-square&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/C-253D55?style=flat-square&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/Java-253D55?style=flat-square&logo=openjdk&logoColor=white) |
-| **Web** | ![React](https://img.shields.io/badge/React-116F73?style=flat-square&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-116F73?style=flat-square&logo=tailwindcss&logoColor=white) ![Recharts](https://img.shields.io/badge/Recharts-116F73?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-116F73?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-116F73?style=flat-square&logo=express&logoColor=white) |
-| **APIs & AI** | ![FastAPI](https://img.shields.io/badge/FastAPI-253D55?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-253D55?style=flat-square&logo=pydantic&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-253D55?style=flat-square&logo=openapiinitiative&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-253D55?style=flat-square&logo=openai&logoColor=white) ![MiniLM](https://img.shields.io/badge/MiniLM-253D55?style=flat-square&logo=huggingface&logoColor=white) |
-| **Data & tools** | ![SQLite](https://img.shields.io/badge/SQLite-116F73?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-116F73?style=flat-square&logo=docker&logoColor=white) ![Compose](https://img.shields.io/badge/Compose-116F73?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-116F73?style=flat-square&logo=git&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-116F73?style=flat-square&logo=pytest&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-116F73?style=flat-square&logo=jest&logoColor=white) |
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
-## Let’s collaborate
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=aambhipatel&theme=neon" alt="aambhipatel contribution activity" />
+</p>
 
-Have any questions or want to connect? [Connect on LinkedIn](https://www.linkedin.com/in/aambhipatel/) or [email me](mailto:aambhipatel2@gmail.com).
+</details>
 
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=aambhipatel&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67939703%3Fu%3D537fa1ad38f10d5a3309a77ef6f91917481d510b%26v%3D4" alt="aambhipatel social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Aambhi Patel · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aambhipatel">GitSkins</a></sub></p>
